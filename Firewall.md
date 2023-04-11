@@ -6,3 +6,9 @@ FIREWALL
 RULES (followed by firewall to filter traffic)
 -These are based on various aspects of the packet-data (source, destination, content, etc).
 
+TYPES
+-Network based
+-Host based
+
+
+
